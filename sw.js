@@ -1,5 +1,5 @@
-const CACHE = "digit-portal-v1";
-const BASE = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
+const CACHE = "digit-portal-v2";
+const BASE = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./vendor/instrument-sans-latin.woff2", "./vendor/instrument-sans-latin-ext.woff2"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)).catch(() => {}));
   self.skipWaiting();
